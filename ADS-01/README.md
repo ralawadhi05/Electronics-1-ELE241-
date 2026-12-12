@@ -22,4 +22,8 @@ The recorded sweep shows an approximately linear output from 0 to 1.6 V. At the 
 
 The results demonstrate voltage division and proportional current flow through a linear resistive network.
 
+## Original laboratory documentation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for circuit schematics, simulation plots and experimental analysis.
+
 [Back to portfolio](../README.md)
