@@ -56,7 +56,7 @@ flowchart TD
 
 ## Repository organization
 
-Each assignment has its own technical documentation, explanatory diagram and selected reported results. Derived quantities are identified separately from recorded simulation values. This portfolio covers all four submitted ADS assignments in the source archive; the accompanying BJT teaching reference and original assessment documents are not redistributed. Diagrams are explanatory rather than original simulation captures.
+Each assignment has its own technical documentation, explanatory diagram and selected reported results. Derived quantities are identified separately from recorded simulation values. This portfolio covers all four submitted ADS assignments in the source archive.
 
 ## Author
 
