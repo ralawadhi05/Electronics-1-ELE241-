@@ -21,4 +21,8 @@ flowchart LR
 
 Reducing channel length to the report's stated value of 0.1 increases simulated drain current from 0.4 to 0.598 mA, a derived increase of 49.5%. The voltage and current differences between calculation and simulation illustrate the importance of model assumptions and operating-point verification.
 
+## Original laboratory documentation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for circuit schematics, simulation plots and experimental analysis.
+
 [Back to portfolio](../README.md)
