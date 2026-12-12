@@ -29,4 +29,8 @@ xychart-beta
 
 The tenfold width increase produces approximately 9.98 times the current while maintaining the reported output voltage at 2.5 V. This demonstrates the significance of transistor sizing and the width-to-length ratio in MOSFET design.
 
+## Original laboratory documentation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for circuit schematics, simulation plots and experimental analysis.
+
 [Back to portfolio](../README.md)
