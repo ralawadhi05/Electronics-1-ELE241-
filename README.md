@@ -2,7 +2,7 @@
 
 **Keysight ADS | Semiconductor Circuits | DC Simulation | Transistor Design**
 
-An engineering portfolio of four Advanced Design System (ADS) simulation assignments completed at the American University of Sharjah in Spring 2025. The work progresses from resistive circuits and diode behavior to MOSFET sizing and transistor operating-point analysis.
+Four circuit-engineering investigations using Keysight Advanced Design System (ADS) completed at the American University of Sharjah in Spring 2025. The work progresses from resistive circuits and diode behavior to MOSFET sizing and transistor operating-point analysis.
 
 ## Simulation portfolio
 
@@ -56,7 +56,7 @@ flowchart TD
 
 ## Repository organization
 
-Each assignment has its own technical documentation, explanatory diagram and selected reported results. Derived quantities are identified separately from recorded simulation values. This portfolio covers all four submitted ADS assignments in the source archive.
+Each assignment includes its laboratory PDF, technical documentation, explanatory diagram and reported results. Derived quantities are identified separately from recorded simulation values. This portfolio covers all four submitted ADS assignments in the source archive.
 
 ## Author
 
