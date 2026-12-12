@@ -23,4 +23,8 @@ flowchart TD
 
 The assignment demonstrates how component orientation and resistance affect nonlinear circuit response. Comparing the three curves connects diode conduction theory with practical simulation analysis.
 
+## Original laboratory documentation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for circuit schematics, simulation plots and experimental analysis.
+
 [Back to portfolio](../README.md)
